@@ -1,0 +1,40 @@
+import type { Policy } from '@/types/index.ts'
+
+export const mockPolicies: Policy[] = [
+  {
+    id: '1',
+    type: 'auto',
+    displayName: 'Auto Insurance',
+    policyNumber: 'POL-2024-1847',
+    status: 'active',
+    premium: 12400,
+    premiumFrequency: 'yearly',
+    validFrom: '2025-01-15',
+    validUntil: '2026-01-14',
+    icon: '🚗',
+  },
+  {
+    id: '2',
+    type: 'health',
+    displayName: 'Health Insurance',
+    policyNumber: 'POL-2024-1623',
+    status: 'active',
+    premium: 7200,
+    premiumFrequency: 'yearly',
+    validFrom: '2025-03-01',
+    validUntil: '2026-02-28',
+    icon: '❤️',
+  },
+  {
+    id: '3',
+    type: 'home',
+    displayName: 'Home Insurance',
+    policyNumber: 'POL-2024-0998',
+    status: 'active',
+    premium: 4800,
+    premiumFrequency: 'yearly',
+    validFrom: '2025-02-01',
+    validUntil: '2026-01-31',
+    icon: '🏠',
+  },
+]
