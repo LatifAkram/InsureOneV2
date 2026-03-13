@@ -15,7 +15,7 @@ export const mockPayments: Payment[] = [
 export const mockPaymentMethods: PaymentMethod[] = [
   {
     id: '1',
-    bankName: 'HDFC Bank',
+    bankName: 'Chase Bank',
     cardType: 'credit',
     lastFourDigits: '4829',
     isDefault: true,

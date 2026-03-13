@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 const platforms = [
   {
-    title: 'PolicyCenter',
+    title: 'Policy',
     description: 'End-to-end policy management with AI-driven underwriting and seamless renewals.',
     color: '#8B5CF6',
     icon: (
@@ -12,7 +12,7 @@ const platforms = [
     ),
   },
   {
-    title: 'BillingCenter',
+    title: 'Billing',
     description: 'Flexible payment plans, automated invoicing, and transparent transaction tracking.',
     color: '#3B82F6',
     icon: (
@@ -22,7 +22,7 @@ const platforms = [
     ),
   },
   {
-    title: 'ClaimCenter',
+    title: 'Claim',
     description: 'Instant FNOL processing, intelligent routing, and rapid claim settlements.',
     color: '#10B981',
     icon: (
@@ -56,11 +56,11 @@ export default function PlatformSection() {
           <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
             Powered by{' '}
             <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-              Guidewire
+              InsureOne
             </span>
           </h2>
           <p className="text-white/50 max-w-lg mx-auto mb-16">
-            Enterprise-grade insurance core system powering millions of policies worldwide.
+            Our proprietary insurance core platform powering millions of policies nationwide.
           </p>
         </motion.div>
 

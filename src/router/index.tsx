@@ -2,11 +2,15 @@ import { createBrowserRouter, Navigate } from 'react-router-dom'
 import { lazy, Suspense } from 'react'
 import LandingLayout from '@/components/layout/LandingLayout.tsx'
 import DashboardLayout from '@/components/layout/DashboardLayout.tsx'
+import AgentDashboardLayout from '@/components/agent/AgentDashboardLayout.tsx'
 import { AuthGuard } from './guards.tsx'
+import { AgentGuard } from './guards.tsx'
 
 const LandingPage = lazy(() => import('@/pages/LandingPage.tsx'))
 const LoginPage = lazy(() => import('@/pages/LoginPage.tsx'))
+const RegisterPage = lazy(() => import('@/pages/RegisterPage.tsx'))
 const DashboardPage = lazy(() => import('@/pages/DashboardPage.tsx'))
+const AgentDashboardPage = lazy(() => import('@/pages/AgentDashboardPage.tsx'))
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage.tsx'))
 
 function SuspenseWrapper({ children }: { children: React.ReactNode }) {
@@ -47,6 +51,14 @@ export const router = createBrowserRouter([
     ),
   },
   {
+    path: '/register',
+    element: (
+      <SuspenseWrapper>
+        <RegisterPage />
+      </SuspenseWrapper>
+    ),
+  },
+  {
     path: '/dashboard',
     element: (
       <AuthGuard>
@@ -60,6 +72,25 @@ export const router = createBrowserRouter([
         element: (
           <SuspenseWrapper>
             <DashboardPage />
+          </SuspenseWrapper>
+        ),
+      },
+    ],
+  },
+  {
+    path: '/agent',
+    element: (
+      <AgentGuard>
+        <AgentDashboardLayout />
+      </AgentGuard>
+    ),
+    children: [
+      { index: true, element: <Navigate to="/agent/home" replace /> },
+      {
+        path: ':tab',
+        element: (
+          <SuspenseWrapper>
+            <AgentDashboardPage />
           </SuspenseWrapper>
         ),
       },

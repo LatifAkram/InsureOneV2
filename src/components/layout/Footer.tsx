@@ -14,7 +14,7 @@ export default function Footer() {
           <div>
             <Logo size="sm" />
             <p className="text-sm text-text-muted mt-4 leading-relaxed">
-              Smart, AI-powered insurance for the modern world. Built on Guidewire InsuranceSuite.
+              Smart, AI-powered insurance for the modern world. Built on InsureOne Platform.
             </p>
           </div>
           {Object.entries(footerLinks).map(([title, links]) => (

@@ -38,7 +38,7 @@ export function generateResponse(query: string): string {
       <strong>Next Payment:</strong> $2,400<br>
       <strong>Due Date:</strong> Apr 1, 2025<br>
       <strong>Policy:</strong> Auto Insurance (POL-2024-1847)<br>
-      <strong>Payment Method:</strong> HDFC •••• 4829<br><br>
+      <strong>Payment Method:</strong> Chase •••• 4829<br><br>
       <strong>Recent Payments:</strong><br>
       • Mar 1 — $1,200 (Auto) ✅ Paid<br>
       • Mar 1 — $600 (Health) ✅ Paid<br>

@@ -8,8 +8,18 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+dist
 dist-ssr
 *.local
+
+# Server
+server/data/
+server/.env
+*.db
+server/uploads/generated/*.pdf
+server/uploads/generated/*.docx
+server/uploads/chat/*
+!server/uploads/**/.gitkeep
 
 # Editor directories and files
 .vscode/*
